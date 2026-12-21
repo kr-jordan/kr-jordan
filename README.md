@@ -1,3 +1,5 @@
+<img src="./jordan-terminal.gif" width="100%" alt="Jordan — Suporte de TI e Desenvolvimento. Python, JavaScript, SQL e Git.">
+
 <img src="./tecnologias.svg" width="100%" alt="Python, JavaScript, HTML, CSS, SQLite e Git">
 
 ### [HelpClass](https://github.com/kr-jordan/HelpClass) · Do laboratório para o código
