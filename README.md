@@ -1,5 +1,3 @@
-<img src="./jordan.svg" width="100%" alt="Jordan — Suporte de TI e desenvolvimento">
-
 <img src="./tecnologias.svg" width="100%" alt="Python, JavaScript, HTML, CSS, SQLite e Git">
 
 ### [HelpClass](https://github.com/kr-jordan/HelpClass) · Do laboratório para o código
