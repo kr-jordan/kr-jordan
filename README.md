@@ -20,16 +20,19 @@ Estudo **Análise e Desenvolvimento de Sistemas no IFSP** e trabalho com suporte
 
 <img src="./helpclass.svg" align="left" width="88" height="74" alt="">
 
-**HelpClass**<br>
-O aluno pede ajuda pelo portal e o instrutor acompanha a fila e o tempo de espera.<br>
-[Ver código](https://github.com/kr-jordan/HelpClass) · [Como testar](https://github.com/kr-jordan/HelpClass#testar-no-windows)
+### HelpClass
 
-<br clear="left">
+**Help desk para laboratórios de informática**
+
+Criei o HelpClass para que meus alunos possam pedir ajuda com um clique no portal da escola.<br>
+No painel, acompanho a fila em tempo real, consulto o tempo de espera e registro os atendimentos.
+
+[Ver código](https://github.com/kr-jordan/HelpClass) · [Como testar](https://github.com/kr-jordan/HelpClass#testar-no-windows)
 
 <img src="./pokedex.svg" align="left" width="88" height="74" alt="">
 
 **Pokédex**<br>
-Busque um Pokémon pelo nome e veja seus tipos, atributos e golpes com dados da PokéAPI.<br>
+Consulta de tipos, atributos e golpes pela PokéAPI.<br>
 [Abrir Pokédex ↗](https://kr-jordan.github.io/pokedex-project/) · [Ver código](https://github.com/kr-jordan/pokedex-project)
 
 <br clear="left">
